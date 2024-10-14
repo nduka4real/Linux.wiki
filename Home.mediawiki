@@ -1,0 +1,2 @@
+# Welcome to the Linux wiki page.
+here we give all the steps used in building our projects. your contribution is highly needed
